@@ -1,0 +1,41 @@
+{
+    "name": "@uniweb/query",
+    "version": "0.1.0",
+    "description": "Filter-only DSL for selecting records from collections. SQL-like predicates with shell-glob LIKE, dotted field paths, zero dependencies.",
+    "type": "module",
+    "exports": {
+        ".": "./src/index.js"
+    },
+    "files": [
+        "src",
+        "docs"
+    ],
+    "keywords": [
+        "uniweb",
+        "query",
+        "filter",
+        "predicate",
+        "dsl",
+        "collections"
+    ],
+    "author": "Proximify",
+    "license": "Apache-2.0",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/uniweb/query.git"
+    },
+    "homepage": "https://github.com/uniweb/query#readme",
+    "bugs": {
+        "url": "https://github.com/uniweb/query/issues"
+    },
+    "engines": {
+        "node": ">=20.19"
+    },
+    "scripts": {
+        "test": "vitest run",
+        "test:watch": "vitest"
+    },
+    "devDependencies": {
+        "vitest": "^2.0.0"
+    }
+}
